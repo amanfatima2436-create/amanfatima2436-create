@@ -1,32 +1,35 @@
 <p align="center">
   <a href="https://github.com/amanfatima2436-create">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Aman%20Fatima%20%F0%9F%91%8B" alt="Hello! I&#39;m Aman Fatima 👋" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hello!%20I'm%20Aman%20Fatima%20%F0%9F%91%8B" alt="Hello! I'm Aman Fatima 👋" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=900&height=44&lines=Software%20Engineering%20Student%20%7C%20Python%20Developer%20%7C%20AI%20%26%20Data%20Analytics;Building%20Practical%20Projects%20with%20Python%2C%20AI%20%26%20Data" alt="Typing headlines" />
+  <img src="https://demolab.com" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
 
-A Software Engineering student and Python developer passionate about building practical applications with AI and data. I enjoy turning ideas into useful projects, exploring RAG and machine learning, and working with data to find meaningful insights. Currently exploring Python development, AI applications, and data analytics while building projects and looking for opportunities to learn, collaborate, and grow.
+Final-year **BS Software Engineering** student at Riphah International University (**CGPA: 3.80/4.00**) focusing on **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Autonomous AI Agents, and AI for Software Engineering (AI4SE)**. I enjoy turning research ideas into working software systems and evaluating their reliability.
 
-🔭 &nbsp;I'm currently working on **Python-based AI and data analytics projects, including RAG applications and business data analysis.**  
-🌱 &nbsp;I'm currently learning **Python development, AI applications, machine learning, data analytics, and software engineering.**  
-👯 &nbsp;I'm looking to collaborate on **Python, AI, data analytics, and beginner-friendly open-source projects.**  
-💬 &nbsp;Ask me about **Python, data analytics, web research, lead generation, and building practical student projects.**  
+🔭 &nbsp;I'm currently working on **a citation-grounded Long-Document QA Agent (400–500+ pages) and an autonomous AI Software Engineering Agent.**  
+🌱 &nbsp;I'm currently exploring **LLM reasoning, grounded information retrieval, multi-agent systems, and automated program repair.**  
+👯 &nbsp;I'm looking to collaborate on **AI research, LLM evaluation, RAG pipelines, and AI-driven software engineering projects.**  
+💬 &nbsp;Ask me about **Python, RAG architectures, sandboxed code agents, and AST-based static analysis.**  
 😄 &nbsp;Pronouns: **She/her**  
-⚡ &nbsp;Fun fact: **I enjoy turning ideas into practical projects and learning by building.**
+🎯 &nbsp;Next Goal: **Seeking a thesis-based MSc in Computer Science / Artificial Intelligence starting Fall 2027.**
 
 ### 🛠️ Tech Stack
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://shields.io" alt="FastAPI" />
+  <img src="https://shields.io" alt="Google Gemini" />
+  <img src="https://shields.io" alt="scikit-learn" />
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://shields.io" alt="React" />
+  <img src="https://shields.io" alt="TypeScript" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
